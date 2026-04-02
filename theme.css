@@ -1,0 +1,815 @@
+/* ============================================================
+   lou-theme — Obsidian Theme
+   Paleta: Terracotta, Sand, Olive, Ochre, Clay, Sea
+   ============================================================ */
+
+/* ── Paleta base ─────────────────────────────────────────── */
+:root {
+  --lou-terracotta:   #BF573F;
+  --lou-sand:         #FAF7F4;
+  --lou-sand-mid:     #F0EBE4;
+  --lou-sand-dark:    #E2D9CE;
+  --lou-olive:        #737046;
+  --lou-olive-dim:    #5a5e30;
+  --lou-ochre:        #BF8641;
+  --lou-clay:         #BF6F41;
+  --lou-sea:          #325156;
+  --lou-sea-dim:      #4a7278;
+
+  --lou-text-dark:    #2b2820;
+  --lou-text-mid:     #4e4a40;
+  --lou-text-faint:   #8a7e6e;
+}
+
+/* ============================================================
+   TEMA CLARO
+   ============================================================ */
+.theme-light {
+
+  /* ── Backgrounds ── */
+  --background-primary:          var(--lou-sand);
+  --background-primary-alt:      var(--lou-sand-mid);
+  --background-secondary:        var(--lou-sand-mid);
+  --background-secondary-alt:    var(--lou-sand-dark);
+  --background-modifier-border:  rgba(50, 81, 86, 0.18);
+  --background-modifier-border-hover: rgba(191, 87, 63, 0.30);
+  --background-modifier-border-focus: rgba(191, 87, 63, 0.55);
+  --background-modifier-error:   rgba(191, 87, 63, 0.15);
+  --background-modifier-error-hover: rgba(191, 87, 63, 0.25);
+  --background-modifier-success: rgba(115, 112, 70, 0.18);
+  --background-modifier-cover:   rgba(58, 53, 40, 0.55);
+  --background-modifier-form-field: var(--lou-sand);
+  --background-modifier-form-field-highlighted: var(--lou-sand-mid);
+  --background-modifier-box-shadow: rgba(58, 53, 40, 0.08);
+  --background-modifier-hover:   rgba(191, 134, 65, 0.10);
+  --background-modifier-active-hover: rgba(191, 87, 63, 0.12);
+
+  /* ── Texto ── */
+  --text-normal:          var(--lou-text-dark);
+  --text-muted:           var(--lou-olive);
+  --text-faint:           var(--lou-text-faint);
+  --text-on-accent:       var(--lou-sand);
+  --text-error:           var(--lou-terracotta);
+  --text-success:         var(--lou-olive);
+  --text-selection:       rgba(191, 134, 65, 0.25);
+  --text-accent:          var(--lou-terracotta);
+  --text-accent-hover:    #a8432b;
+
+  /* ── Headings ── */
+  --h1-color: var(--lou-sea);
+  --h2-color: var(--lou-sea);
+  --h3-color: var(--lou-terracotta);
+  --h4-color: var(--lou-olive);
+  --h5-color: var(--lou-sea);
+  --h6-color: var(--lou-olive);
+
+  /* ── Interactive ── */
+  --interactive-normal:   var(--lou-sand-mid);
+  --interactive-hover:    var(--lou-sand-dark);
+  --interactive-accent:   var(--lou-terracotta);
+  --interactive-accent-hover: #a8432b;
+  --interactive-success:  var(--lou-olive);
+
+  /* ── Scrollbar ── */
+  --scrollbar-bg:         transparent;
+  --scrollbar-thumb-bg:   rgba(50, 81, 86, 0.28);
+  --scrollbar-active-thumb-bg: var(--lou-sea);
+
+  /* ── Código inline ── */
+  --code-background:      var(--lou-sand-mid);
+  --code-normal:          var(--lou-clay);
+  --code-comment:         var(--lou-text-faint);
+  --code-function:        var(--lou-terracotta);
+  --code-important:       var(--lou-terracotta);
+  --code-keyword:         var(--lou-sea);
+  --code-operator:        var(--lou-ochre);
+  --code-property:        var(--lou-olive);
+  --code-punctuation:     var(--lou-text-mid);
+  --code-string:          var(--lou-olive-dim);
+  --code-tag:             var(--lou-clay);
+  --code-value:           var(--lou-ochre);
+
+  /* ── Tags ── */
+  --tag-color:            var(--lou-terracotta);
+  --tag-background:       rgba(191, 87, 63, 0.12);
+  --tag-border-color:     rgba(191, 87, 63, 0.25);
+  --tag-color-hover:      var(--lou-sand);
+  --tag-background-hover: var(--lou-terracotta);
+  --tag-border-color-hover: var(--lou-terracotta);
+
+  /* ── Links ── */
+  --link-color:            var(--lou-terracotta);
+  --link-color-hover:      #a8432b;
+  --link-decoration:       underline;
+  --link-unresolved-color: var(--lou-ochre);
+  --link-unresolved-opacity: 0.8;
+  --link-unresolved-decoration-style: dashed;
+  --link-external-color:   var(--lou-sea);
+  --link-external-color-hover: #24393c;
+  --link-external-decoration: underline;
+
+  /* ── Checklist / tasks ── */
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--lou-text-faint);
+
+  /* ── Blockquote ── */
+  --blockquote-border-thickness: 3px;
+  --blockquote-border-color: var(--lou-sea);
+  --blockquote-color: var(--lou-text-mid);
+  --blockquote-font-style: italic;
+
+  /* ── Tabela ── */
+  --table-border-width: 1px;
+  --table-border-color: rgba(50, 81, 86, 0.18);
+  --table-header-background: var(--lou-sand-mid);
+  --table-header-background-hover: var(--lou-sand-dark);
+  --table-header-border-width: 1px;
+  --table-header-border-color: rgba(50, 81, 86, 0.28);
+  --table-row-background-hover: rgba(50, 81, 86, 0.07);
+  --table-column-alt-background: rgba(50, 81, 86, 0.04);
+  --table-row-alt-background: rgba(50, 81, 86, 0.03);
+
+  /* ── Callouts ── */
+  --callout-border-opacity: 0.25;
+  --callout-border-width: 0px;
+  --callout-padding: 12px 16px;
+  --callout-radius: 8px;
+  --callout-info-color: 50, 81, 86;        /* Sea */
+  --callout-warning-color: 191, 134, 65;   /* Ochre */
+  --callout-danger-color: 191, 87, 63;     /* Terracotta */
+  --callout-success-color: 115, 112, 70;   /* Olive */
+  --callout-tip-color: 191, 111, 65;       /* Clay */
+  --callout-note-color: 50, 81, 86;        /* Sea */
+  --callout-todo-color: 191, 134, 65;      /* Ochre */
+  --callout-quote-color: 115, 112, 70;     /* Olive */
+
+  /* ── Graph ── */
+  --graph-color-fill: var(--lou-sand-mid);
+  --graph-color-fill-tag: var(--lou-terracotta);
+  --graph-color-fill-attachment: var(--lou-clay);
+  --graph-color-arrow: rgba(50, 81, 86, 0.5);
+  --graph-color-circle: var(--lou-sea);
+  --graph-color-line: rgba(50, 81, 86, 0.25);
+  --graph-color-text: var(--lou-text-dark);
+  --graph-color-unresolved: rgba(115, 112, 70, 0.55);
+
+  /* ── File explorer ── */
+  --nav-item-color: var(--lou-text-mid);
+  --nav-item-color-hover: var(--lou-sea);
+  --nav-item-color-active: var(--lou-terracotta);
+  --nav-item-background-hover: rgba(50, 81, 86, 0.08);
+  --nav-item-background-active: rgba(191, 87, 63, 0.10);
+  --nav-heading-color: var(--lou-sea);
+  --nav-collapse-icon-color: var(--lou-olive);
+  --nav-indentation-guide-color: rgba(50, 81, 86, 0.22);
+  --nav-indentation-guide-width: 1px;
+  --nav-item-parent-padding: 0 8px;
+
+  /* ── Tabs ── */
+  --tab-background-active: var(--lou-sand);
+  --tab-text-color: var(--lou-text-mid);
+  --tab-text-color-focused: var(--lou-sea);
+  --tab-text-color-focused-active: var(--lou-terracotta);
+  --tab-text-color-active: var(--lou-sea);
+  --tab-outline-color: rgba(50, 81, 86, 0.18);
+
+  /* ── Slider ── */
+  --slider-thumb-border-color: var(--lou-sea);
+  --slider-thumb-bg: var(--lou-sand);
+  --slider-track-background: var(--lou-sand-dark);
+  --slider-track-color: var(--lou-sea);
+
+  /* ── Toggle ── */
+  --toggle-border-color: var(--lou-sand-dark);
+  --toggle-thumb-color: var(--lou-sand);
+  --background-modifier-active: rgba(191, 87, 63, 0.15);
+
+  /* ── Prompt / modal ── */
+  --prompt-border-color: var(--lou-sea);
+}
+
+/* ============================================================
+   TEMA ESCURO
+   ============================================================ */
+.theme-dark {
+
+  /* ── Backgrounds ── */
+  --background-primary:          #1e1b17;
+  --background-primary-alt:      #181510;
+  --background-secondary:        #141210;
+  --background-secondary-alt:    #0e0c09;
+  --background-modifier-border:  rgba(191, 134, 65, 0.15);
+  --background-modifier-border-hover: rgba(191, 134, 65, 0.30);
+  --background-modifier-border-focus: rgba(191, 134, 65, 0.55);
+  --background-modifier-error:   rgba(191, 87, 63, 0.18);
+  --background-modifier-error-hover: rgba(191, 87, 63, 0.28);
+  --background-modifier-success: rgba(115, 112, 70, 0.18);
+  --background-modifier-cover:   rgba(0, 0, 0, 0.65);
+  --background-modifier-form-field: #1e1b17;
+  --background-modifier-form-field-highlighted: #252119;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.35);
+  --background-modifier-hover:   rgba(191, 134, 65, 0.08);
+  --background-modifier-active-hover: rgba(191, 134, 65, 0.14);
+
+  /* ── Texto ── */
+  --text-normal:          #cfc9be;
+  --text-muted:           #8a8a60;
+  --text-faint:           #5e5c4a;
+  --text-on-accent:       #1e1b17;
+  --text-error:           var(--lou-terracotta);
+  --text-success:         #8a8a60;
+  --text-selection:       rgba(191, 134, 65, 0.22);
+  --text-accent:          var(--lou-ochre);
+  --text-accent-hover:    #d4963a;
+
+  /* ── Headings ── */
+  --h1-color: var(--lou-sand);
+  --h2-color: var(--lou-sea-dim);
+  --h3-color: var(--lou-ochre);
+  --h4-color: #8a8a60;
+  --h5-color: var(--lou-sea-dim);
+  --h6-color: var(--lou-clay);
+
+  /* ── Interactive ── */
+  --interactive-normal:   #252119;
+  --interactive-hover:    #2e2a22;
+  --interactive-accent:   var(--lou-ochre);
+  --interactive-accent-hover: #d4963a;
+  --interactive-success:  #8a8a60;
+
+  /* ── Scrollbar ── */
+  --scrollbar-bg:         transparent;
+  --scrollbar-thumb-bg:   rgba(191, 134, 65, 0.20);
+  --scrollbar-active-thumb-bg: var(--lou-ochre);
+
+  /* ── Código inline ── */
+  --code-background:      #252119;
+  --code-normal:          var(--lou-clay);
+  --code-comment:         #5e5c4a;
+  --code-function:        var(--lou-ochre);
+  --code-important:       var(--lou-terracotta);
+  --code-keyword:         var(--lou-sea-dim);
+  --code-operator:        var(--lou-ochre);
+  --code-property:        #8a8a60;
+  --code-punctuation:     #7a7460;
+  --code-string:          #8a8a60;
+  --code-tag:             var(--lou-clay);
+  --code-value:           var(--lou-ochre);
+
+  /* ── Tags ── */
+  --tag-color:            var(--lou-terracotta);
+  --tag-background:       rgba(191, 87, 63, 0.15);
+  --tag-border-color:     rgba(191, 87, 63, 0.20);
+  --tag-color-hover:      var(--lou-sand);
+  --tag-background-hover: var(--lou-terracotta);
+  --tag-border-color-hover: var(--lou-terracotta);
+
+  /* ── Links ── */
+  --link-color:            var(--lou-ochre);
+  --link-color-hover:      #d4963a;
+  --link-decoration:       underline;
+  --link-unresolved-color: var(--lou-clay);
+  --link-unresolved-opacity: 0.7;
+  --link-unresolved-decoration-style: dashed;
+  --link-external-color:   var(--lou-sea-dim);
+  --link-external-color-hover: #6a9aa0;
+  --link-external-decoration: underline;
+
+  /* ── Checklist / tasks ── */
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: #5e5c4a;
+
+  /* ── Blockquote ── */
+  --blockquote-border-thickness: 3px;
+  --blockquote-border-color: var(--lou-sea-dim);
+  --blockquote-color: #8a8a60;
+  --blockquote-font-style: italic;
+
+  /* ── Tabela ── */
+  --table-border-width: 1px;
+  --table-border-color: rgba(191, 134, 65, 0.15);
+  --table-header-background: #141210;
+  --table-header-background-hover: #1a1814;
+  --table-header-border-width: 1px;
+  --table-header-border-color: rgba(191, 134, 65, 0.25);
+  --table-row-background-hover: rgba(191, 134, 65, 0.06);
+  --table-column-alt-background: rgba(191, 134, 65, 0.03);
+  --table-row-alt-background: rgba(191, 134, 65, 0.03);
+
+  /* ── Callouts ── */
+  --callout-border-opacity: 0.20;
+  --callout-border-width: 0px;
+  --callout-padding: 12px 16px;
+  --callout-radius: 8px;
+  --callout-info-color: 74, 114, 120;      /* Sea dim */
+  --callout-warning-color: 191, 134, 65;   /* Ochre */
+  --callout-danger-color: 191, 87, 63;     /* Terracotta */
+  --callout-success-color: 138, 138, 96;   /* Olive dim */
+  --callout-tip-color: 191, 111, 65;       /* Clay */
+  --callout-note-color: 74, 114, 120;      /* Sea dim */
+  --callout-todo-color: 191, 134, 65;      /* Ochre */
+  --callout-quote-color: 138, 138, 96;     /* Olive dim */
+
+  /* ── Graph ── */
+  --graph-color-fill: #252119;
+  --graph-color-fill-tag: rgba(191, 134, 65, 0.8);
+  --graph-color-fill-attachment: rgba(191, 111, 65, 0.8);
+  --graph-color-arrow: rgba(74, 114, 120, 0.5);
+  --graph-color-circle: var(--lou-sea-dim);
+  --graph-color-line: rgba(50, 81, 86, 0.30);
+  --graph-color-text: #cfc9be;
+  --graph-color-unresolved: rgba(191, 87, 63, 0.5);
+
+  /* ── File explorer ── */
+  --nav-item-color: #7a9ea3;
+  --nav-item-color-hover: var(--lou-sea-dim);
+  --nav-item-color-active: var(--lou-ochre);
+  --nav-item-background-hover: rgba(50, 81, 86, 0.18);
+  --nav-item-background-active: rgba(191, 134, 65, 0.14);
+  --nav-heading-color: var(--lou-sea-dim);
+  --nav-collapse-icon-color: rgba(74, 114, 120, 0.6);
+  --nav-indentation-guide-color: rgba(50, 81, 86, 0.30);
+  --nav-indentation-guide-width: 1px;
+  --nav-item-parent-padding: 0 8px;
+
+  /* ── Tabs ── */
+  --tab-background-active: #1e1b17;
+  --tab-text-color: #5e5c4a;
+  --tab-text-color-focused: var(--lou-sea-dim);
+  --tab-text-color-focused-active: var(--lou-ochre);
+  --tab-text-color-active: var(--lou-sea-dim);
+  --tab-outline-color: rgba(50, 81, 86, 0.25);
+
+  /* ── Slider ── */
+  --slider-thumb-border-color: var(--lou-sea-dim);
+  --slider-thumb-bg: #1e1b17;
+  --slider-track-background: #252119;
+  --slider-track-color: var(--lou-sea-dim);
+
+  /* ── Toggle ── */
+  --toggle-border-color: #252119;
+  --toggle-thumb-color: #cfc9be;
+  --background-modifier-active: rgba(191, 134, 65, 0.18);
+
+  /* ── Prompt / modal ── */
+  --prompt-border-color: var(--lou-ochre);
+}
+
+/* ============================================================
+   TIPOGRAFIA
+   ============================================================ */
+.theme-light,
+.theme-dark {
+  --font-text-size: 16px;
+  --font-text-theme: "Inter", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-interface-theme: "Inter", system-ui, -apple-system, sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+
+  --h1-size: 1.9em;
+  --h2-size: 1.55em;
+  --h3-size: 1.3em;
+  --h4-size: 1.12em;
+  --h5-size: 1em;
+  --h6-size: 0.9em;
+
+  --h1-weight: 700;
+  --h2-weight: 700;
+  --h3-weight: 700;
+  --h4-weight: 700;
+  --h5-weight: 700;
+  --h6-weight: 700;
+
+  --h1-line-height: 1.2;
+  --h2-line-height: 1.25;
+  --h3-line-height: 1.3;
+  --normal-weight: 400;
+  --line-height-normal: 1.75;
+  --max-width: 100%;
+
+  --bold-weight: 600;
+  --bold-color: inherit;
+  --italic-color: inherit;
+
+  --list-indent: 2em;
+  --paragraph-spacing: 0.75em;
+
+  --border-width: 1px;
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 10px;
+  --radius-xl: 16px;
+
+  --input-height: 34px;
+  --input-radius: var(--radius-m);
+  --button-radius: var(--radius-m);
+  --toggle-radius: 50%;
+  --toggle-thumb-radius: 50%;
+
+  --ribbon-width: 44px;
+  --header-height: 40px;
+  --sidebar-width: 260px;
+}
+
+/* ============================================================
+   ESTILO DO EDITOR
+   ============================================================ */
+
+
+
+/* Cursor */
+.cm-cursor, .cm-cursor-primary {
+  border-left: 2px solid var(--lou-terracotta) !important;
+}
+
+.theme-dark .cm-cursor,
+.theme-dark .cm-cursor-primary {
+  border-left: 2px solid var(--lou-ochre) !important;
+}
+
+/* Seleção de texto */
+.theme-light .cm-selectionBackground,
+.theme-light ::selection {
+  background-color: rgba(191, 134, 65, 0.25) !important;
+}
+
+.theme-dark .cm-selectionBackground,
+.theme-dark ::selection {
+  background-color: rgba(191, 134, 65, 0.22) !important;
+}
+
+/* Active line highlight */
+.cm-active-line {
+  background-color: rgba(191, 134, 65, 0.07) !important;
+}
+
+/* Folding */
+.cm-fold-indicator .svg-icon {
+  color: var(--lou-ochre);
+}
+
+/* ============================================================
+   CÓDIGO
+   ============================================================ */
+
+/* Bloco de código */
+.markdown-rendered pre,
+.cm-s-obsidian .HyperMD-codeblock {
+  border-radius: var(--radius-l);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.theme-light .markdown-rendered pre {
+  background: var(--lou-sand-mid) !important;
+}
+
+.theme-dark .markdown-rendered pre {
+  background: #252119 !important;
+}
+
+/* Código inline */
+.theme-light .markdown-rendered code:not(pre code) {
+  background: var(--lou-sand-mid);
+  color: var(--lou-clay);
+  border-radius: var(--radius-s);
+  padding: 1px 6px;
+  font-size: 0.875em;
+}
+
+.theme-dark .markdown-rendered code:not(pre code) {
+  background: #2a2420;
+  color: var(--lou-clay);
+  border-radius: var(--radius-s);
+  padding: 1px 6px;
+  font-size: 0.875em;
+}
+
+/* ============================================================
+   TAGS
+   ============================================================ */
+.tag {
+  border-radius: 20px !important;
+  font-size: 0.8em;
+  font-weight: 500;
+  padding: 2px 10px !important;
+  border: 1px solid var(--tag-border-color);
+  transition: background 0.15s, color 0.15s;
+}
+
+.tag:hover {
+  color: var(--tag-color-hover) !important;
+  background: var(--tag-background-hover) !important;
+  border-color: var(--tag-border-color-hover) !important;
+}
+
+/* ============================================================
+   BLOCKQUOTE
+   ============================================================ */
+.markdown-rendered blockquote {
+  border-left: var(--blockquote-border-thickness) solid var(--blockquote-border-color);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  padding: 10px 16px;
+  color: var(--blockquote-color);
+  font-style: var(--blockquote-font-style);
+  margin: 1em 0;
+}
+
+.theme-light .markdown-rendered blockquote {
+  background: rgba(191, 134, 65, 0.07);
+}
+
+.theme-dark .markdown-rendered blockquote {
+  background: rgba(191, 87, 63, 0.08);
+}
+
+/* ============================================================
+   CALLOUTS
+   ============================================================ */
+.callout {
+  border-radius: var(--callout-radius) !important;
+  padding: var(--callout-padding);
+}
+
+.callout-title {
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+/* ============================================================
+   LINKS INTERNOS
+   ============================================================ */
+.internal-link {
+  text-decoration: var(--link-decoration);
+  text-underline-offset: 2px;
+}
+
+.is-unresolved {
+  text-decoration-style: var(--link-unresolved-decoration-style);
+}
+
+/* ============================================================
+   SIDEBAR / NAVEGAÇÃO
+   ============================================================ */
+.nav-folder-title,
+.nav-file-title {
+  border-radius: var(--radius-m);
+  padding: 3px 8px;
+  transition: background 0.12s;
+}
+
+.nav-folder-title.is-active,
+.nav-file-title.is-active {
+  color: var(--nav-item-color-active);
+  font-weight: 500;
+}
+
+/* Nav folder collapse icon */
+.nav-folder-collapse-indicator {
+  color: var(--nav-collapse-icon-color);
+}
+
+/* ============================================================
+   ABAS
+   ============================================================ */
+.workspace-tab-header {
+  border-radius: var(--radius-m) var(--radius-m) 0 0;
+  transition: background 0.12s;
+}
+
+.workspace-tab-header.is-active {
+  font-weight: 500;
+}
+
+/* ============================================================
+   BARRA LATERAL / RIBBON
+   ============================================================ */
+.side-dock-ribbon {
+  border-right: 1px solid var(--background-modifier-border);
+}
+
+.theme-light .side-dock-ribbon {
+  background: var(--lou-sand-mid);
+}
+
+.theme-dark .side-dock-ribbon {
+  background: #141210;
+}
+
+.side-dock-ribbon-action:hover {
+  color: var(--interactive-accent) !important;
+}
+
+/* ============================================================
+   STATUS BAR
+   ============================================================ */
+.status-bar {
+  font-size: 11px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.theme-light .status-bar {
+  background: var(--lou-sand-mid);
+  color: var(--lou-olive);
+}
+
+.theme-dark .status-bar {
+  background: #141210;
+  color: #5e5c4a;
+}
+
+/* ============================================================
+   MODAL / PROMPT (command palette, quick switcher)
+   ============================================================ */
+.prompt {
+  border: 1px solid var(--prompt-border-color) !important;
+  border-radius: var(--radius-l) !important;
+  overflow: hidden;
+}
+
+.suggestion-item.is-selected {
+  background: var(--background-modifier-hover) !important;
+  color: var(--text-accent) !important;
+}
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--scrollbar-thumb-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-active-thumb-bg);
+}
+
+/* ============================================================
+   TABELA
+   ============================================================ */
+.markdown-rendered table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92em;
+}
+
+.markdown-rendered th {
+  background: var(--table-header-background);
+  font-weight: 600;
+  color: var(--text-normal);
+  border-bottom: var(--table-header-border-width) solid var(--table-header-border-color);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.markdown-rendered td {
+  padding: 7px 12px;
+  border-bottom: var(--table-border-width) solid var(--table-border-color);
+}
+
+.markdown-rendered tr:hover td {
+  background: var(--table-row-background-hover);
+}
+
+/* ============================================================
+   LINHA HORIZONTAL
+   ============================================================ */
+.markdown-rendered hr {
+  border: none;
+  border-top: 1px solid var(--background-modifier-border);
+  margin: 2em 0;
+}
+
+/* ============================================================
+   CHECKLIST
+   ============================================================ */
+.markdown-rendered .task-list-item-checkbox {
+  accent-color: var(--interactive-accent);
+  margin-right: 6px;
+}
+
+.markdown-rendered li.task-list-item[data-task="x"] {
+  color: var(--checklist-done-color);
+  text-decoration: var(--checklist-done-decoration);
+}
+
+/* ============================================================
+   BOTÕES
+   ============================================================ */
+button.mod-cta {
+  background: var(--interactive-accent) !important;
+  color: var(--text-on-accent) !important;
+  border-radius: var(--button-radius);
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+button.mod-cta:hover {
+  background: var(--interactive-accent-hover) !important;
+}
+
+/* ============================================================
+   GRAPH VIEW
+   ============================================================ */
+.graph-view.color-fill { color: var(--graph-color-fill); }
+.graph-view.color-fill-tag { color: var(--graph-color-fill-tag); }
+.graph-view.color-fill-attachment { color: var(--graph-color-fill-attachment); }
+.graph-view.color-arrow { color: var(--graph-color-arrow); }
+.graph-view.color-circle { color: var(--graph-color-circle); }
+.graph-view.color-line { color: var(--graph-color-line); }
+.graph-view.color-text { color: var(--graph-color-text); }
+.graph-view.color-fill-unresolved { color: var(--graph-color-unresolved); }
+
+/* ============================================================
+   CANVAS
+   ============================================================ */
+.theme-light .canvas-background {
+  background-color: #ede6d9;
+  background-image: radial-gradient(circle, rgba(115, 112, 70, 0.25) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.theme-dark .canvas-background {
+  background-color: #181510;
+  background-image: radial-gradient(circle, rgba(191, 134, 65, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.canvas-node {
+  border-radius: var(--radius-l) !important;
+}
+
+/* ============================================================
+   WORKSPACE (espaço geral)
+   ============================================================ */
+.workspace-split.mod-root .workspace-leaf-content {
+  padding: 0;
+}
+
+/* Padding confortável no editor */
+.cm-editor,
+.markdown-source-view.mod-cm6 .cm-contentContainer {
+  padding: 0;
+}
+
+/* Largura total, alinhada com o título da página */
+.markdown-preview-view .markdown-preview-section {
+  max-width: 100%;
+  margin: 0;
+  padding: 32px 0;
+}
+
+/* ============================================================
+   MODO LEITURA — refinamentos
+   ============================================================ */
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  margin-top: 1.4em;
+  margin-bottom: 0.4em;
+  line-height: 1.25;
+}
+
+.markdown-rendered p {
+  margin-bottom: var(--paragraph-spacing);
+}
+
+.markdown-rendered ul,
+.markdown-rendered ol {
+  padding-left: var(--list-indent);
+}
+
+.markdown-rendered li {
+  margin-bottom: 0.3em;
+}
+
+.markdown-rendered img {
+  border-radius: var(--radius-l);
+  max-width: 100%;
+}
+
+/* ============================================================
+   ANIMAÇÕES SUTIS
+   ============================================================ */
+.nav-file-title,
+.nav-folder-title,
+.workspace-tab-header,
+.tag,
+.internal-link,
+button {
+  transition: color 0.12s ease, background 0.12s ease;
+}
+
+/* ============================================================
+   FIM — lou-theme
+   ============================================================ */
